@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0709-to-lower-case) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
