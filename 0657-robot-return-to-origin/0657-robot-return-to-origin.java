@@ -7,11 +7,11 @@ class Solution {
         for (int i = 0; i < moves.length() ; i++) {
             if(moves.charAt(i) == 'U') {
                 countU++;
-            }if(moves.charAt(i) == 'D') {
+            }else if(moves.charAt(i) == 'D') {
                 countD++;
-            }if(moves.charAt(i) == 'L') {
+            }else if(moves.charAt(i) == 'L') {
                 countL++;
-            }if(moves.charAt(i) == 'R') {
+            }else if(moves.charAt(i) == 'R') {
                 countR++;
             }
         }
