@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0168-excel-sheet-column-title) |
 | [0387-first-unique-character-in-a-string](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0657-robot-return-to-origin](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0709-to-lower-case) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/0657-robot-return-to-origin) |
 | [3498-reverse-degree-of-a-string](https://github.com/lakshya0708g/Java_DSA_Practice/tree/master/3498-reverse-degree-of-a-string) |
 ## Primality Test
 |  |
